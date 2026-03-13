@@ -1,0 +1,22 @@
+{
+  "status": "commited",
+  "type": "backend",
+  "scope": "codebase",
+  "localEndpoint": "http://localhost:5000/:\\Users\\turbs\\OneDrive\\Desktop\\Nano\\backend",
+  "backendAuthType": "public",
+  "executionArgs": {
+    "projectName": "backend",
+    "projectPath": "c:\\Users\\turbs\\OneDrive\\Desktop\\Nano\\backend",
+    "testIds": [
+      "TC001",
+      "TC005",
+      "TC007",
+      "TC008",
+      "TC010"
+    ],
+    "additionalInstruction": "Test all endpoints in the test plan. Assume the server is already running on port 5000. For POST/PUT requests, use realistic mock data following the schema in the routes. If a test fails due to missing data in the database, provide a solution to initialize or seed the database.",
+    "envs": {
+      "API_KEY": "sk-user-BIQG8GMcN52nFFgx9pyY30XS83Keac8_eWOyybsk-9u3XrBKOFjKLNEVtWlZbwnKcBeMzy4fNIBP5Y5jp5VokfWnHYvyRMqrTpr4saSiYYRIpSd0lYYbrl6ZJw-eutF2mGc"
+    }
+  }
+}

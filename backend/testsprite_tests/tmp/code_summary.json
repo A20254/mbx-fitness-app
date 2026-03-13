@@ -1,0 +1,80 @@
+{
+    "tech_stack": [
+        "javascript",
+        "express",
+        "postgresql",
+        "node.js"
+    ],
+    "features": [
+        {
+            "name": "Server Setup",
+            "description": "Main entry point of the backend server with middleware configuration (cors, helmet, rate limiting).",
+            "files": [
+                "server.js"
+            ]
+        },
+        {
+            "name": "Services Management",
+            "description": "API endpoints for managing fitness services.",
+            "files": [
+                "routes/services.js"
+            ]
+        },
+        {
+            "name": "Pricing Plans",
+            "description": "API endpoints for fitness plans and pricing.",
+            "files": [
+                "routes/pricing.js"
+            ]
+        },
+        {
+            "name": "Testimonials",
+            "description": "API endpoints for customer testimonials.",
+            "files": [
+                "routes/testimonials.js"
+            ]
+        },
+        {
+            "name": "Contact System",
+            "description": "API endpoints for handling contact form submissions.",
+            "files": [
+                "routes/contact.js"
+            ]
+        },
+        {
+            "name": "Memberships",
+            "description": "API endpoints for managing member subscriptions.",
+            "files": [
+                "routes/memberships.js"
+            ]
+        },
+        {
+            "name": "Facility Management",
+            "description": "API endpoints for gym facilities information.",
+            "files": [
+                "routes/facilities.js"
+            ]
+        },
+        {
+            "name": "Tour Bookings",
+            "description": "API endpoints for booking gym tours.",
+            "files": [
+                "routes/tours.js"
+            ]
+        },
+        {
+            "name": "Media Uploads",
+            "description": "API endpoints for uploading and managing media (images/videos).",
+            "files": [
+                "routes/media.js"
+            ]
+        },
+        {
+            "name": "Database Configuration",
+            "description": "PostgreSQL database connection and configuration.",
+            "files": [
+                "db/config.js"
+            ]
+        }
+    ]
+}

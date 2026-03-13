@@ -1,0 +1,12 @@
+{
+    "appId": "com.mbxfitness.app",
+    "appName": "MBX Fitness",
+    "webDir": "dist",
+    "bundledWebRuntime": false,
+    "android": {
+        "allowMixedContent": true
+    },
+    "server": {
+        "androidScheme": "https"
+    }
+}
